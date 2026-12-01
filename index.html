@@ -357,6 +357,26 @@
     margin-top:36px;font-size:12px;color:#8A8073;
   }
 
+  /* ---- drafting sample: highlights + link ---- */
+  .spot-highlights{list-style:none;position:relative;margin:4px 0 22px;max-width:620px;}
+  .spot-highlights li{
+    position:relative;padding:10px 0 10px 22px;font-size:14px;color:#D8CFC2;
+    border-top:1px solid rgba(255,255,255,0.1);
+  }
+  .spot-highlights li:first-child{border-top:none;}
+  .spot-highlights li::before{
+    content:"";position:absolute;left:2px;top:19px;width:7px;height:7px;border-radius:50%;
+    background:var(--brass-light);
+  }
+  .spot-highlights strong{color:#fff;font-weight:600;}
+  .spot-link{
+    display:inline-block;margin-top:22px;color:var(--brass-light);font-size:14px;font-weight:500;
+    text-decoration:none;border-bottom:1px solid var(--brass-light);position:relative;
+  }
+  .spot-link:hover{color:#fff;border-bottom-color:#fff;}
+  .spot-note{position:relative;margin-top:14px;font-size:12px;color:#B8AFA1;}
+  .section-intro{max-width:620px;color:var(--text-secondary);font-size:16px;margin:-14px 0 26px;}
+
   @media (max-width:720px){
     .hero{grid-template-columns:1fr;}
     .hero-orb{display:none;}
@@ -376,6 +396,7 @@
       <ul>
         <li><a href="#focus">Focus</a></li>
         <li><a href="#experience">Experience</a></li>
+        <li><a href="#drafting">Drafting</a></li>
         <li><a href="#writing">Writing</a></li>
         <li><a href="#education">Education</a></li>
         <li><a href="#contact">Contact</a></li>
@@ -498,6 +519,40 @@
           <li>Organising team member for SCRIPTIVOX, the school's first national article writing competition.</li>
         </ul>
       </div>
+    </div>
+  </section>
+
+  <section id="drafting">
+    <div class="eyebrow reveal">Drafting samples</div>
+    <h2 class="section-title reveal">Sample agreements I've drafted</h2>
+    <p class="section-intro reveal">I draft sample agreements to show how I approach commercial and technology contracts in practice, from risk allocation to data protection terms. The Master Services Agreement below is one example, and the folder linked in the card holds my drafted samples.</p>
+    <div class="spotlight reveal">
+      <div class="eyebrow">Featured sample</div>
+      <h3>Master Services Agreement: technology and AI managed services for a health diagnostics group</h3>
+      <p>A three-year framework agreement between a fictional technology services provider and a diagnostics network that handles sensitive health data. It lets each engagement be commissioned through a Statement of Work, while allocating the risks that come with personal data processing and AI development under India's DPDP Act. All parties are fictional.</p>
+      <ul class="spot-highlights">
+        <li><strong>Framework structure.</strong> Separate SOWs with no minimum purchase commitment, and an order of precedence that ranks the data processing addendum first.</li>
+        <li><strong>DPDP allocation.</strong> Client as Data Fiduciary and provider as Data Processor, a 4-hour breach notification window, and India-only storage of client data.</li>
+        <li><strong>Tiered liability.</strong> A general cap at 100% of twelve months' fees, plus a separate data breach cap at the higher of 300% of fees or INR 15 crore.</li>
+        <li><strong>Service levels.</strong> 99.5% monthly availability, service credits framed as a price adjustment rather than a penalty, and a chronic failure termination trigger.</li>
+        <li><strong>IP and open source.</strong> Client owns the deliverables, background IP is licensed perpetually, and third-party software requires disclosure and approval.</li>
+      </ul>
+      <div class="spotlight-stats">
+        <div class="stat-chip">
+          <div class="stat-num">16</div>
+          <div class="stat-label">Clauses</div>
+        </div>
+        <div class="stat-chip">
+          <div class="stat-num">7</div>
+          <div class="stat-label">Pages</div>
+        </div>
+        <div class="stat-chip">
+          <div class="stat-num">3 yrs</div>
+          <div class="stat-label">Initial term</div>
+        </div>
+      </div>
+      <a href="https://drive.google.com/drive/folders/1SgHTn6grxDBzeagDIowHv5emE_ZvoTWl" target="_blank" rel="noopener" class="spot-link">Browse my sample agreements →</a>
+      <div class="spot-note">Opens a Google Drive folder. The schedules referred to in the MSA are not attached to this sample.</div>
     </div>
   </section>
 
